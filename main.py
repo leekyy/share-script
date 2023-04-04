@@ -86,6 +86,9 @@ class Script:
             logger.info('测试过程将只以无头模式进行')
             logger.info('开始测试无头浏览器特征是否正确隐藏')
 
+            self.get_proxies()
+            self.switch_proxies()
+
             self.driver.get('https://bot.sannysoft.com/')
 
             time.sleep(3.5)
