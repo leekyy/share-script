@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b897fbbf-0bd8-416c-a3ae-b5207135dd5b" name="变更" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/bot_test.png" beforeDir="false" />
-    </list>
+    <list default="true" id="b897fbbf-0bd8-416c-a3ae-b5207135dd5b" name="变更" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -130,7 +127,7 @@
       <option name="presentableId" value="Default" />
       <updated>1680586302434</updated>
       <workItem from="1680586303638" duration="1151000" />
-      <workItem from="1680589800519" duration="1585000" />
+      <workItem from="1680589800519" duration="2099000" />
     </task>
     <task id="LOCAL-00001" summary="By leek">
       <created>1680590344844</created>
@@ -139,7 +136,14 @@
       <option name="project" value="LOCAL" />
       <updated>1680590344844</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="By leek">
+      <created>1680596355239</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1680596355239</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
