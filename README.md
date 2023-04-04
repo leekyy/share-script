@@ -62,10 +62,8 @@ chmod -R 777 chromedriver
 ## 运行
 
 ```
-source ./venv/bin/activate
-
-pip3 
-
-nohup python3 ~/python/script/main.py > ~/script.log 2>&1 &
+source ./.venv/bin/activate
+pip3 install -r requirements.txt
+nohup python3 ~/python/script/main.py -hl -e testing -t > ~/script.log 2>&1 &
 ```
 
