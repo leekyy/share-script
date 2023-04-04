@@ -48,7 +48,7 @@ class Script:
 
         self.options = webdriver.ChromeOptions()
 
-        if self.args.headless:
+        if self.args.headless or self.args.test:
             self.options.add_argument('--headless')  # 启用无头模式
 
         self.options.add_argument(f'user-agent={Script.USER_AGENT}')
@@ -612,7 +612,7 @@ class Script:
 
 
 if __name__ == '__main__':
-    name = 'chrome'
+    name = 'chromedriver-mac-111-linux-111'
     for line in os.popen("ps ax | grep " + name + " | grep -v grep"):
         fields = line.split()
         logger.info(f'fields is : {fields}')
