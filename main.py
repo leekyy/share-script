@@ -537,9 +537,9 @@ class Script:
 
             return result
         else:
-            logger.info(f'暂无任务;等待{60 * 60}秒;')
-            # time.sleep(60 * 60)
-            time.sleep(60 * 60)
+            sleep_time = os.getenv(f'SLEEP_TIME', default=60)
+            logger.info(f'暂无任务;等待{sleep_time}秒;')
+            time.sleep(sleep_time)
             pass
 
     def get_proxies(self):
