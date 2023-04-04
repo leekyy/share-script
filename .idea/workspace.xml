@@ -5,8 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b897fbbf-0bd8-416c-a3ae-b5207135dd5b" name="变更" comment="">
+      <change beforePath="$PROJECT_DIR$/.env.local" beforeDir="false" afterPath="$PROJECT_DIR$/.env.local" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env.production" beforeDir="false" afterPath="$PROJECT_DIR$/.env.production" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env.testing" beforeDir="false" afterPath="$PROJECT_DIR$/.env.testing" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/chromedriver/chromedriver-linux-111" beforeDir="false" afterPath="$PROJECT_DIR$/chromedriver/chromedriver-linux-v111" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/chromedriver/chromedriver-mac-111" beforeDir="false" afterPath="$PROJECT_DIR$/chromedriver/chromedriver-mac-v111" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/stealth.min.js" beforeDir="false" afterPath="$PROJECT_DIR$/resources/stealth.min.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,7 +56,7 @@
       <recent name="$PROJECT_DIR$/chrome" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.main">
+  <component name="RunManager" selected="Python.main-test">
     <configuration name="main-test" type="PythonConfigurationType" factoryName="Python">
       <module name="script" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -130,7 +135,7 @@
       <option name="presentableId" value="Default" />
       <updated>1680586302434</updated>
       <workItem from="1680586303638" duration="1151000" />
-      <workItem from="1680589800519" duration="4850000" />
+      <workItem from="1680589800519" duration="5002000" />
     </task>
     <task id="LOCAL-00001" summary="By leek">
       <created>1680590344844</created>
@@ -167,18 +172,37 @@
       <option name="project" value="LOCAL" />
       <updated>1680601904227</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="By leek&#10;优化脚本">
+      <created>1680605225599</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1680605225599</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.History.Properties">
+    <option name="COLUMN_ID_ORDER">
+      <list>
+        <option value="Default.Root" />
+        <option value="Default.Author" />
+        <option value="Default.Date" />
+        <option value="Default.Subject" />
+        <option value="Space.CommitStatus" />
+      </list>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="By leek" />
-    <option name="LAST_COMMIT_MESSAGE" value="By leek" />
+    <MESSAGE value="By leek&#10;优化脚本" />
+    <option name="LAST_COMMIT_MESSAGE" value="By leek&#10;优化脚本" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/script$main_test.coverage" NAME="main-test 覆盖结果" MODIFIED="1680586582261" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/script$main_test.coverage" NAME="main-test 覆盖结果" MODIFIED="1680605245810" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/script$main.coverage" NAME="main 覆盖结果" MODIFIED="1680598716964" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
