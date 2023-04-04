@@ -612,7 +612,9 @@ class Script:
 
 
 if __name__ == '__main__':
-    name = 'chromedriver-mac-111-linux-111'
+    logger.add("runtime.log", rotation='00:00')
+
+    name = 'chrome'
     for line in os.popen("ps ax | grep " + name + " | grep -v grep"):
         fields = line.split()
         logger.info(f'fields is : {fields}')
