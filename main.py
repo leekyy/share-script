@@ -542,7 +542,7 @@ class Script:
         else:
             sleep_time = os.getenv(f'SLEEP_TIME', default=60)
             logger.info(f'暂无任务;等待{sleep_time}秒;')
-            time.sleep(sleep_time)
+            time.sleep(int(sleep_time))
             pass
 
     def get_proxies(self):
